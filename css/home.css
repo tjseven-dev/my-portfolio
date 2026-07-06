@@ -1,0 +1,177 @@
+/* ============================================================
+   home.css
+   Styles exclusive to index.html — two-column hero, photo
+   frame, stats row, skill pills, and featured work section.
+   Depends on: global.css (loaded first)
+   ============================================================ */
+
+/* ------------------------------------------------------------
+   Hero — two-column layout (text left / photo right)
+   ------------------------------------------------------------ */
+.hero__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-12);
+  align-items: center;
+}
+
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.hero__greeting {
+  font-size: clamp(1rem, 2vw, 1.125rem);
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+/* Blinking role line with cursor */
+.hero__role {
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  font-weight: 600;
+  color: var(--cyan-300);
+  letter-spacing: 0.01em;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15em;
+}
+.hero__role::after {
+  content: '|';
+  animation: cursor-blink 1s step-end infinite;
+  color: var(--cyan-300);
+  font-weight: 300;
+}
+@keyframes cursor-blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+
+/* ------------------------------------------------------------
+   Photo column
+   ------------------------------------------------------------ */
+.hero__photo-col {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero__photo-frame {
+  position: relative;
+  width: clamp(240px, 36vw, 380px);
+  aspect-ratio: 3 / 4;
+  border-radius: var(--radius-2xl);
+  overflow: hidden;
+  border: 2px solid rgba(0, 212, 255, 0.35);
+  box-shadow:
+    0 0 0 6px rgba(0, 212, 255, 0.06),
+    0 0 60px rgba(0, 212, 255, 0.18),
+    var(--shadow-card);
+}
+
+/* Outer glow ring */
+.hero__photo-frame::before {
+  content: '';
+  position: absolute;
+  inset: -8px;
+  border-radius: calc(var(--radius-2xl) + 8px);
+  border: 1px solid rgba(0, 212, 255, 0.12);
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Placeholder shown until a real photo is provided */
+.hero__photo-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  background: linear-gradient(160deg, var(--navy-600) 0%, var(--navy-800) 100%);
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-align: center;
+  padding: var(--space-6);
+  cursor: pointer;
+  transition: background var(--transition-normal);
+}
+.hero__photo-placeholder:hover {
+  background: linear-gradient(160deg, var(--navy-500) 0%, var(--navy-700) 100%);
+}
+.hero__photo-placeholder svg {
+  width: 3rem;
+  height: 3rem;
+  opacity: 0.35;
+}
+.hero__photo-hint {
+  font-size: 0.75rem;
+  color: var(--cyan-300);
+  opacity: 0.7;
+}
+
+/* Real profile image (replace placeholder with <img>) */
+.hero__photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+/* ------------------------------------------------------------
+   Stats row
+   ------------------------------------------------------------ */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: var(--space-6);
+  padding-block:  var(--space-16);
+  padding-inline: var(--space-6);
+  background: var(--navy-800);
+  border-top:    1px solid rgba(0, 212, 255, 0.08);
+  border-bottom: 1px solid rgba(0, 212, 255, 0.08);
+}
+
+.stat-item            { text-align: center; }
+.stat-item__number {
+  font-size: 2.25rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--cyan-300);
+  text-shadow: 0 0 20px rgba(0, 212, 255, 0.4);
+  line-height: 1;
+  margin-bottom: var(--space-2);
+}
+.stat-item__label     { font-size: 0.875rem; color: var(--text-secondary); font-weight: 500; }
+
+/* ------------------------------------------------------------
+   Skill pills
+   ------------------------------------------------------------ */
+.skill-pill {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-lg);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-align: center;
+  transition:
+    border-color var(--transition-fast),
+    color        var(--transition-fast),
+    background   var(--transition-fast),
+    box-shadow   var(--transition-fast);
+}
+.skill-pill:hover {
+  border-color: var(--cyan-300);
+  color: var(--cyan-300);
+  background: rgba(0, 212, 255, 0.06);
+  box-shadow: 0 0 14px rgba(0, 212, 255, 0.1);
+}

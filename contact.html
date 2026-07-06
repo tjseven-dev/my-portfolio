@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+      content="Get in touch with Tumaini Jonas Mabamba for broadcast projects, graphic design work, ICT support, or collaboration opportunities in Dodoma, Tanzania." />
+    <title>Contact Tumaini Mabamba | Broadcast Engineer &amp; Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="assets/js/interactions.css" />
+  </head>
+  <body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+      <div class="container">
+        <a href="index.html" class="nav-logo">Tumaini Mabamba</a>
+        <button class="nav-toggle" aria-label="Toggle navigation"
+                aria-expanded="false" aria-controls="primary-nav">
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="index.html"    class="nav-link">Home</a></li>
+            <li><a href="about.html"    class="nav-link">About</a></li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
+            <li><a href="contact.html"  class="nav-link nav-link--active nav-link--cta" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+
+      <!-- ===== PAGE HERO ===== -->
+      <section class="hero page-hero" aria-labelledby="contact-heading">
+        <div class="hero__inner">
+          <div class="hero__content" style="align-items:center">
+            <span class="hero__badge">Let's Work Together</span>
+            <h1 id="contact-heading" class="hero__title" style="text-align:center;font-size:clamp(2rem,5vw,3rem)">
+              Contact <span style="color:var(--cyan-300)">Me!</span>
+            </h1>
+            <p class="hero__description" style="text-align:center">
+              Have a broadcast project, design brief, or collaboration idea?
+              Fill out the form or reach out directly &mdash; I'd love to hear from you.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CONTACT BODY ===== -->
+      <section class="section section--dark" aria-labelledby="form-heading">
+        <div class="container">
+          <div class="contact-layout">
+
+            <!-- FORM -->
+            <div>
+              <h2 id="form-heading" class="section-title">
+                Send a <span class="accent">Message</span>
+              </h2>
+              <div class="section-divider"></div>
+
+              <form action="/submit-contact" method="POST" novalidate>
+
+                <!-- Row 1: name + email side by side on wider screens -->
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-5);" class="form-row-2">
+                  <div class="form-group" style="margin-bottom:0">
+                    <label class="form-label" for="full-name">
+                      Full Name <abbr title="required">*</abbr>
+                    </label>
+                    <input class="form-input" type="text" id="full-name" name="full-name"
+                      autocomplete="name" placeholder="Your full name"
+                      required aria-required="true" />
+                  </div>
+                  <div class="form-group" style="margin-bottom:0">
+                    <label class="form-label" for="mobile">Mobile Number</label>
+                    <input class="form-input" type="tel" id="mobile" name="mobile"
+                      autocomplete="tel" placeholder="+255 000 000 000" />
+                  </div>
+                </div>
+
+                <!-- Row 2: email + subject -->
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-5);margin-top:var(--space-5);" class="form-row-2">
+                  <div class="form-group" style="margin-bottom:0">
+                    <label class="form-label" for="email">
+                      Email Address <abbr title="required">*</abbr>
+                    </label>
+                    <input class="form-input" type="email" id="email" name="email"
+                      autocomplete="email" placeholder="your@email.com"
+                      required aria-required="true" />
+                  </div>
+                  <div class="form-group" style="margin-bottom:0">
+                    <label class="form-label" for="subject">Subject</label>
+                    <input class="form-input" type="text" id="subject" name="subject"
+                      placeholder="Design, broadcast, ICT…" />
+                  </div>
+                </div>
+
+                <!-- Message -->
+                <div class="form-group" style="margin-top:var(--space-5)">
+                  <label class="form-label" for="message">
+                    Your Message <abbr title="required">*</abbr>
+                  </label>
+                  <textarea class="form-textarea" id="message" name="message"
+                    rows="6" placeholder="Tell me about your project or idea…"
+                    required aria-required="true"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn--primary">Submit &rarr;</button>
+
+              </form>
+            </div>
+
+            <!-- CONNECT SIDEBAR -->
+            <aside aria-labelledby="direct-contact-heading">
+              <div class="connect-card">
+                <h2 id="direct-contact-heading" class="connect-card__title">
+                  Direct <span style="color:var(--cyan-300)">Contact</span>
+                </h2>
+                <address>
+                  <ul class="connect-list">
+                    <li>
+                      <a href="mailto:tumainimabamba@gmail.com" class="connect-item">
+                        <span class="connect-item__dot"></span>
+                        tumainimabamba@gmail.com
+                      </a>
+                    </li>
+                    <li>
+                      <a href="tel:+255672454037" class="connect-item">
+                        <span class="connect-item__dot"></span>
+                        +255 672 454 037
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#" class="connect-item">
+                        <span class="connect-item__dot"></span>
+                        Dodoma, Tanzania
+                      </a>
+                    </li>
+                  </ul>
+                </address>
+
+                <div style="margin-top:var(--space-6);padding:var(--space-4);border-radius:var(--radius-md);background:rgba(0,212,255,0.05);border:1px solid rgba(0,212,255,0.15);">
+                  <p style="font-size:0.8125rem;color:var(--cyan-300);font-weight:600;margin-bottom:var(--space-2);">Currently Available For</p>
+                  <p style="font-size:0.875rem;color:var(--text-secondary);line-height:1.75;">
+                    Freelance design &bull; Broadcast productions &bull;
+                    ICT consulting &bull; Web development &bull; Event media coverage
+                  </p>
+                </div>
+
+              </div>
+            </aside>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+      <div class="container">
+        <p class="footer-copy">&copy; 2026 Tumaini Jonas Mabamba. All rights reserved.</p>
+        <nav aria-label="Footer navigation">
+          <ul class="footer-nav">
+            <li><a href="index.html"    class="footer-link">Home</a></li>
+            <li><a href="about.html"    class="footer-link">About</a></li>
+            <li><a href="projects.html" class="footer-link">Projects</a></li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+
+    <script>
+      const toggle = document.querySelector('.nav-toggle');
+      const nav    = document.getElementById('primary-nav');
+      if (toggle && nav) {
+        toggle.addEventListener('click', () => {
+          const open = nav.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', open);
+        });
+      }
+    </script>
+
+    <!-- Responsive 2-col form rows collapse on mobile -->
+    <style>
+      @media (max-width: 480px) {
+        .form-row-2 { grid-template-columns: 1fr !important; }
+      }
+    </style>
+
+  </body>
+</html>

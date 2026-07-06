@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+      content="Learn about Tumaini Jonas Mabamba — Broadcast Engineer and IT Specialist studying at University of Dodoma, with hands-on experience in media, ICT, and design." />
+    <title>About Tumaini Mabamba | Broadcast Engineer &amp; IT Specialist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="assets/js/interactions.css" />
+    <style>
+      /* About page hero — subtle design work background */
+      .about-hero-bg {
+        position: absolute;
+        inset: 0;
+        background-image: url('assets/images/profile.jpg');
+        background-size: cover;
+        background-position: center top;
+        opacity: 0.09;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+      <div class="container">
+        <a href="index.html" class="nav-logo">Tumaini Mabamba</a>
+        <button class="nav-toggle" aria-label="Toggle navigation"
+                aria-expanded="false" aria-controls="primary-nav">
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="index.html"    class="nav-link">Home</a></li>
+            <li><a href="about.html"    class="nav-link nav-link--active" aria-current="page">About</a></li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
+            <li><a href="contact.html"  class="nav-link nav-link--cta">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+
+      <!-- ===== PAGE HERO ===== -->
+      <section class="hero page-hero" aria-labelledby="about-heading">
+        <div class="about-hero-bg" aria-hidden="true"></div>
+        <div class="hero__inner">
+          <div class="hero__content" style="align-items:center">
+            <span class="hero__badge">About Me</span>
+            <h1 id="about-heading" class="hero__title" style="text-align:center">
+              Where Engineering<br />Meets <span style="color:var(--cyan-300)">Creativity</span>
+            </h1>
+            <p class="hero__description" style="text-align:center">
+              Broadcast Engineer and IT Professional with experience in live broadcasting,
+              network infrastructure, video production, graphics design, and multimedia
+              development — based in Dodoma, Tanzania.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SUMMARY ===== -->
+      <section class="section section--alt" aria-labelledby="summary-heading">
+        <div class="container container--narrow">
+          <h2 id="summary-heading" class="section-title">
+            Professional <span class="accent">Summary</span>
+          </h2>
+          <div class="section-divider"></div>
+          <p style="color:var(--text-secondary);line-height:1.9;font-size:1.0625rem;">
+            Competent in operating broadcast equipment, editing videos, live streaming,
+            and creating visual content for televisions, web-based mediums, and
+            organisational communication needs. I bring together a rare combination of
+            technical engineering skills and artistic design sensibility — allowing me
+            to contribute meaningfully across production studios, ICT departments, and
+            creative agencies.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== MY SKILLS — bars like reference ===== -->
+      <section class="section section--dark" aria-labelledby="skills-heading">
+        <div class="container">
+          <h2 id="skills-heading" class="section-title">
+            My <span class="accent">Skills</span>
+          </h2>
+          <div class="section-divider"></div>
+
+          <div class="skills-2col">
+
+            <!-- Technical Skills -->
+            <div>
+              <h3 class="skills-2col__group-title">Technical Skills</h3>
+              <div class="skill-bars" role="list">
+
+                <div class="skill-bars__item" role="listitem">
+                  <div class="skill-bar__header">
+                    <span class="skill-bar__name">Graphics Design</span>
+                    <span class="skill-bar__pct">90%</span>
+                  </div>
+                  <div class="skill-bar__track">
+                    <div class="skill-bar__fill" data-width="90"></div>
+                  </div>
+                </div>
+
+                <div class="skill-bars__item" role="listitem">
+                  <div class="skill-bar__header">
+                    <span class="skill-bar__name">Video Editing</span>
+                    <span class="skill-bar__pct">85%</span>
+                  </div>
+                  <div class="skill-bar__track">
+                    <div class="skill-bar__fill" data-width="85"></div>
+                  </div>
+                </div>
+
+                <div class="skill-bars__item" role="listitem">
+                  <div class="skill-bar__header">
+                    <span class="skill-bar__name">Multimedia Production</span>
+                    <span class="skill-bar__pct">88%</span>
+                  </div>
+                  <div class="skill-bar__track">
+                    <div class="skill-bar__fill" data-width="88"></div>
+                  </div>
+                </div>
+
+                <div class="skill-bars__item" role="listitem">
+                  <div class="skill-bar__header">
+                    <span class="skill-bar__name">Broadcasting Systems</span>
+                    <span class="skill-bar__pct">80%</span>
+                  </div>
+                  <div class="skill-bar__track">
+                    <div class="skill-bar__fill" data-width="80"></div>
+                  </div>
+                </div>
+
+                <div class="skill-bars__item" role="listitem">
+                  <div class="skill-bar__header">
+                    <span class="skill-bar__name">ICT Support</span>
+                    <span class="skill-bar__pct">82%</span>
+                  </div>
+                  <div class="skill-bar__track">
+                    <div class="skill-bar__fill" data-width="82"></div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Professional Skills -->
+            <div>
+              <h3 class="skills-2col__group-title">Professional Skills</h3>
+              <div class="skill-bars" role="list">
+
+                <div class="skill-bars__item" role="listitem">
+                  <div class="skill-bar__header">
+                    <span class="skill-bar__name">Web Development</span>
+                    <span class="skill-bar__pct">75%</span>
+                  </div>
+                  <div class="skill-bar__track">
+                    <div class="skill-bar__fill" data-width="75"></div>
+                  </div>
+                </div>
+
+                <div class="skill-bars__item" role="listitem">
+                  <div class="skill-bar__header">
+                    <span class="skill-bar__name">Graphic Design</span>
+                    <span class="skill-bar__pct">90%</span>
+                  </div>
+                  <div class="skill-bar__track">
+                    <div class="skill-bar__fill" data-width="90"></div>
+                  </div>
+                </div>
+
+                <div class="skill-bars__item" role="listitem">
+                  <div class="skill-bar__header">
+                    <span class="skill-bar__name">Live Streaming</span>
+                    <span class="skill-bar__pct">78%</span>
+                  </div>
+                  <div class="skill-bar__track">
+                    <div class="skill-bar__fill" data-width="78"></div>
+                  </div>
+                </div>
+
+                <div class="skill-bars__item" role="listitem">
+                  <div class="skill-bar__header">
+                    <span class="skill-bar__name">Digital Communication</span>
+                    <span class="skill-bar__pct">85%</span>
+                  </div>
+                  <div class="skill-bar__track">
+                    <div class="skill-bar__fill" data-width="85"></div>
+                  </div>
+                </div>
+
+                <div class="skill-bars__item" role="listitem">
+                  <div class="skill-bar__header">
+                    <span class="skill-bar__name">ICT Marketing</span>
+                    <span class="skill-bar__pct">70%</span>
+                  </div>
+                  <div class="skill-bar__track">
+                    <div class="skill-bar__fill" data-width="70"></div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div><!-- end .skills-2col -->
+
+          <!-- Soft skills + languages row -->
+          <div style="margin-top:var(--space-12);display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:var(--space-5);">
+            <div class="card" style="flex-direction:row;align-items:flex-start;gap:var(--space-4);">
+              <div class="card__icon card__icon--brand" style="flex-shrink:0">SS</div>
+              <div>
+                <h3 class="card__title">Soft Skills</h3>
+                <p class="card__body">Collaboration &bull; Creativity &bull; Communication &bull; Critical Thinking</p>
+              </div>
+            </div>
+            <div class="card" style="flex-direction:row;align-items:flex-start;gap:var(--space-4);">
+              <div class="card__icon card__icon--cyan" style="flex-shrink:0">LG</div>
+              <div>
+                <h3 class="card__title">Languages</h3>
+                <p class="card__body">
+                  English <span style="color:var(--cyan-300);font-weight:600">(Fluent)</span>
+                  &bull;
+                  Swahili <span style="color:var(--cyan-300);font-weight:600">(Fluent)</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===== EDUCATION ===== -->
+      <section class="section section--alt" aria-labelledby="education-heading">
+        <div class="container container--mid">
+          <h2 id="education-heading" class="section-title">
+            My <span class="accent">Journey</span> &mdash; Education
+          </h2>
+          <div class="section-divider"></div>
+          <ul class="edu-list">
+            <li>
+              <article class="edu-card">
+                <div class="edu-card__badge edu-card__badge--brand">BSC</div>
+                <div>
+                  <h3 class="edu-card__title">B.Sc. in Digital Content and Broadcasting Engineering</h3>
+                  <p class="edu-card__sub">University of Dodoma &mdash; Nov 2023 &ndash; 2027</p>
+                  <p style="font-size:0.875rem;color:var(--text-muted);margin-top:var(--space-2);line-height:1.7;">
+                    Focused on broadcasting systems, digital media production, and multimedia technologies.
+                    Hands-on experience in broadcast engineering, content creation, video production,
+                    and media technology solutions.
+                  </p>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ===== WORK EXPERIENCE ===== -->
+      <section class="section section--dark" aria-labelledby="experience-heading">
+        <div class="container container--mid">
+          <h2 id="experience-heading" class="section-title">
+            My <span class="accent">Journey</span> &mdash; Experience
+          </h2>
+          <div class="section-divider"></div>
+          <ul class="timeline">
+
+            <li class="timeline__item">
+              <div class="timeline__dot timeline__dot--active"></div>
+              <article class="card">
+                <h3 class="card__title">IT Specialist, ICT Department &mdash; CASFETA</h3>
+                <p class="timeline__date timeline__date--active">June 2024 &ndash; 2026</p>
+                <ul style="color:var(--text-secondary);font-size:0.875rem;line-height:1.85;padding-left:var(--space-4);list-style:disc;">
+                  <li>Served as ICT Leader and Media Team Member at CASFETA CIVE (Branch), UDOM (Zonal), Dodoma Jiji (District), Dodoma (Regional), and National levels.</li>
+                  <li>Provided ICT support, digital communication management, media coverage, and event documentation.</li>
+                  <li>Supported multimedia production, information management, and technical operations during conferences, seminars, and outreach programs.</li>
+                </ul>
+              </article>
+            </li>
+
+            <li class="timeline__item">
+              <div class="timeline__dot timeline__dot--past"></div>
+              <article class="card">
+                <h3 class="card__title">Graphics Designer &mdash; Glorifer LTD</h3>
+                <p class="timeline__date timeline__date--past">Dec 2024 &ndash; 2025</p>
+                <ul style="color:var(--text-secondary);font-size:0.875rem;line-height:1.85;padding-left:var(--space-4);list-style:disc;">
+                  <li>Designed graphics, posters, and digital content for events and social media.</li>
+                  <li>Captured and edited photos and videos for promotional and documentation purposes.</li>
+                  <li>Managed event documentation, media archives, and digital content organisation.</li>
+                  <li>Supported multimedia production and visual communication activities.</li>
+                </ul>
+              </article>
+            </li>
+
+            <li class="timeline__item">
+              <div class="timeline__dot timeline__dot--past"></div>
+              <article class="card">
+                <h3 class="card__title">Industrial Practical Training &mdash; TVE and EFM</h3>
+                <p class="timeline__date timeline__date--past">July &ndash; Sept 2025</p>
+                <ul style="color:var(--text-secondary);font-size:0.875rem;line-height:1.85;padding-left:var(--space-4);list-style:disc;">
+                  <li>Assisted in broadcasting systems operation and technical maintenance.</li>
+                  <li>Supported audio, video, live production, and media coverage.</li>
+                  <li>Participated in content creation, editing, and documentation.</li>
+                  <li>Performed basic ICT support and equipment troubleshooting.</li>
+                </ul>
+              </article>
+            </li>
+
+          </ul>
+        </div>
+      </section>
+
+      <!-- ===== RESUME CTA ===== -->
+      <aside class="resume-cta" aria-labelledby="resume-heading">
+        <div class="container container--narrow">
+          <h2 id="resume-heading" class="resume-cta__title">Want the Full Picture?</h2>
+          <p class="resume-cta__body">Download my RESUME to see my complete work history, skills, and credentials.</p>
+          <a href="assets/documents/Tumaini Jonas Mabamba_resume.pdf"
+             download="Tumaini_Jonas_Mabamba_Resume.pdf"
+             class="btn btn--primary">
+            Download Resume (PDF)
+          </a>
+        </div>
+      </aside>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+      <div class="container">
+        <p class="footer-copy">&copy; 2026 Tumaini Jonas Mabamba. All rights reserved.</p>
+        <nav aria-label="Footer navigation">
+          <ul class="footer-nav">
+            <li><a href="index.html"    class="footer-link">Home</a></li>
+            <li><a href="projects.html" class="footer-link">Projects</a></li>
+            <li><a href="contact.html"  class="footer-link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile nav
+      const toggle = document.querySelector('.nav-toggle');
+      const nav    = document.getElementById('primary-nav');
+      if (toggle && nav) {
+        toggle.addEventListener('click', () => {
+          const open = nav.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', open);
+        });
+      }
+
+      // Animate skill bars when they scroll into view
+      const fills = document.querySelectorAll('.skill-bar__fill');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const el = entry.target;
+            el.style.width = el.dataset.width + '%';
+            observer.unobserve(el);
+          }
+        });
+      }, { threshold: 0.3 });
+      fills.forEach(f => observer.observe(f));
+    </script>
+
+  </body>
+</html>

@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+      content="Browse Tumaini Mabamba's design portfolio — posters, flyers, branding, social media graphics, and broadcast media projects." />
+    <title> Tumaini Mabamba | Portfolio </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="assets/js/interactions.css" />
+    <style>
+      /* ── Carousel visual panel ── */
+      .carousel__visual { position: relative; overflow: hidden; }
+
+      .carousel__img {
+        position: absolute;
+        inset: 0;
+        width: 100%; height: 100%;
+        object-fit: cover;
+        object-position: center;
+        display: block;
+        transition: transform 600ms ease;
+      }
+      .carousel__slide:hover .carousel__img { transform: scale(1.04); }
+
+      /* Dark overlay so text/badge stays readable over photos */
+      .carousel__visual-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(135deg, rgba(5,13,26,0.65) 0%, rgba(5,13,26,0.25) 100%);
+        pointer-events: none;
+      }
+      .carousel__category { position: relative; z-index: 2; }
+
+      /* ── Featured work card thumbnails ── */
+      .card-thumb {
+        width: 100%;
+        height: 11rem;
+        object-fit: cover;
+        object-position: center;
+        border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+        margin: calc(-1 * var(--space-6)) calc(-1 * 1.75rem) var(--space-4);
+        width: calc(100% + 3.5rem);
+        display: block;
+        transition: transform 400ms ease;
+      }
+      .card:hover .card-thumb { transform: scale(1.03); }
+      .card-thumb-wrap {
+        overflow: hidden;
+        border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+        margin: calc(-1 * var(--space-6)) calc(-1 * 1.75rem) var(--space-5);
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+      <div class="container">
+        <a href="index.html" class="nav-logo">Tumaini Mabamba</a>
+        <button class="nav-toggle" aria-label="Toggle navigation"
+                aria-expanded="false" aria-controls="primary-nav">
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="index.html"    class="nav-link">Home</a></li>
+            <li><a href="about.html"    class="nav-link">About</a></li>
+            <li><a href="projects.html" class="nav-link nav-link--active" aria-current="page">Projects</a></li>
+            <li><a href="contact.html"  class="nav-link nav-link--cta">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+
+      <!-- ===== PAGE HERO ===== -->
+      <section class="hero page-hero" aria-labelledby="projects-heading">
+        <div class="hero__inner">
+          <div class="hero__content" style="align-items:center">
+            <span class="hero__badge">Design &amp; Broadcast Portfolio</span>
+            <h1 id="projects-heading" class="hero__title" style="text-align:center;font-size:clamp(2rem,5vw,3rem)">
+              My <span style="color:var(--cyan-300)">Projects</span>
+            </h1>
+            <p class="hero__description" style="text-align:center">
+              A curated collection of graphic design work, broadcast productions,
+              ICT initiatives, and web development projects &mdash; each telling a story
+              through craft and technology.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== DESIGN SHOWCASE CAROUSEL ===== -->
+      <section class="showcase" aria-labelledby="design-heading">
+        <div class="container">
+          <div class="section-row">
+            <div>
+              <h2 id="design-heading" class="section-title" style="margin-bottom:var(--space-2)">
+                Graphics Design <span class="accent">Showcase</span>
+              </h2>
+              <p style="color:var(--text-secondary);font-size:0.9375rem;">
+                Visual work created for events, organisations, social media, and branding campaigns.
+              </p>
+            </div>
+            <p style="font-size:0.8125rem;color:var(--text-muted);" aria-live="polite" id="carousel-counter">1 / 10</p>
+          </div>
+
+          <div class="carousel__progress" role="progressbar" aria-valuenow="10" aria-valuemin="0" aria-valuemax="100">
+            <div class="carousel__progress-bar" id="carousel-progress" style="width:10%"></div>
+          </div>
+
+          <div class="carousel" style="margin-top:var(--space-8)">
+            <div class="carousel__track-wrapper">
+              <div class="carousel__track" id="carousel-track" role="list">
+
+                <!-- ── SLIDE 1 ── Poster.jpg -->
+                <div class="carousel__slide" role="listitem" aria-label="Slide 1 of 10">
+                  <div class="carousel__slide-inner">
+                    <div class="carousel__visual">
+                      <img src="assets/images/Poster.jpg" alt="Event Promotion Poster" class="carousel__img" />
+                      <div class="carousel__visual-overlay"></div>
+                      <span class="carousel__category">Event Poster</span>
+                    </div>
+                    <div class="carousel__info">
+                      <p class="carousel__number">01 &mdash; Glorifer LTD</p>
+                      <h3 class="carousel__title">Event Promotion Poster Series</h3>
+                      <p class="carousel__desc">
+                        High-impact promotional posters designed for live events and community gatherings.
+                        Bold typography meets vibrant imagery to capture attention and communicate
+                        key information at a glance.
+                      </p>
+                      <ul class="tag-list">
+                        <li class="tag">Poster Design</li>
+                        <li class="tag">Typography</li>
+                        <li class="tag">Event Graphics</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- ── SLIDE 2 ── Glorifer_LA.jpg -->
+                <div class="carousel__slide" role="listitem" aria-label="Slide 2 of 10">
+                  <div class="carousel__slide-inner">
+                    <div class="carousel__visual">
+                      <img src="assets/images/Glorifer_LA.jpg" alt="Glorifer LTD Brand Design" class="carousel__img" />
+                      <div class="carousel__visual-overlay"></div>
+                      <span class="carousel__category">Branding</span>
+                    </div>
+                    <div class="carousel__info">
+                      <p class="carousel__number">02 &mdash; Glorifer LTD</p>
+                      <h3 class="carousel__title">Glorifer Brand Identity</h3>
+                      <p class="carousel__desc">
+                        Brand identity and visual communication materials developed for Glorifer LTD —
+                        including digital assets, promotional content, and consistent visual styling
+                        across all organisational platforms.
+                      </p>
+                      <ul class="tag-list">
+                        <li class="tag">Brand Identity</li>
+                        <li class="tag">Visual Design</li>
+                        <li class="tag">Digital Assets</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- ── SLIDE 3 ── Mashauri_Glorifer.jpg -->
+                <div class="carousel__slide" role="listitem" aria-label="Slide 3 of 10">
+                  <div class="carousel__slide-inner">
+                    <div class="carousel__visual">
+                      <img src="assets/images/Mashauri_Glorifer.jpg" alt="Mashauri Glorifer Campaign" class="carousel__img" />
+                      <div class="carousel__visual-overlay"></div>
+                      <span class="carousel__category">Social Media</span>
+                    </div>
+                    <div class="carousel__info">
+                      <p class="carousel__number">03 &mdash; Glorifer LTD</p>
+                      <h3 class="carousel__title">Social Media Campaign Graphics</h3>
+                      <p class="carousel__desc">
+                        Cohesive social media visual sets designed to boost engagement, strengthen
+                        brand voice, and maintain consistent identity across Facebook, Instagram,
+                        and other platforms.
+                      </p>
+                      <ul class="tag-list">
+                        <li class="tag">Social Media</li>
+                        <li class="tag">Campaign Design</li>
+                        <li class="tag">Photoshop</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- ── SLIDE 4 ── Seminar CIVE-Recovered.jpg -->
+                <div class="carousel__slide" role="listitem" aria-label="Slide 4 of 10">
+                  <div class="carousel__slide-inner">
+                    <div class="carousel__visual">
+                      <img src="assets/images/Seminar CIVE-Recovered.jpg" alt="CASFETA CIVE Seminar Design" class="carousel__img" />
+                      <div class="carousel__visual-overlay"></div>
+                      <span class="carousel__category">Seminar Design</span>
+                    </div>
+                    <div class="carousel__info">
+                      <p class="carousel__number">04 &mdash; CASFETA CIVE</p>
+                      <h3 class="carousel__title">CASFETA Seminar &amp; Event Materials</h3>
+                      <p class="carousel__desc">
+                        Print-ready and digital materials for CASFETA conferences and seminars —
+                        designed to represent the professional standard of each organisational
+                        event across branch, zonal, and national levels.
+                      </p>
+                      <ul class="tag-list">
+                        <li class="tag">Print Design</li>
+                        <li class="tag">Event Materials</li>
+                        <li class="tag">CASFETA</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- ── SLIDE 5 ── Principles of design class.jpg -->
+                <div class="carousel__slide" role="listitem" aria-label="Slide 5 of 10">
+                  <div class="carousel__slide-inner">
+                    <div class="carousel__visual">
+                      <img src="assets/images/Principles of design class.jpg" alt="Principles of Design Class Poster" class="carousel__img" />
+                      <div class="carousel__visual-overlay"></div>
+                      <span class="carousel__category">Educational</span>
+                    </div>
+                    <div class="carousel__info">
+                      <p class="carousel__number">05 &mdash; Academic Design Work</p>
+                      <h3 class="carousel__title">Principles of Design — Class Poster</h3>
+                      <p class="carousel__desc">
+                        Academic design project demonstrating mastery of core visual design
+                        principles — balance, contrast, hierarchy, alignment, and repetition —
+                        applied to a real-world educational communication piece.
+                      </p>
+                      <ul class="tag-list">
+                        <li class="tag">Design Principles</li>
+                        <li class="tag">Layout</li>
+                        <li class="tag">Typography</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- ── SLIDE 6 ── BHM_Ramadhan_kareem.jpg -->
+                <div class="carousel__slide" role="listitem" aria-label="Slide 6 of 10">
+                  <div class="carousel__slide-inner">
+                    <div class="carousel__visual">
+                      <img src="assets/images/BHM_Ramadhan_kareem.jpg" alt="Ramadhan Kareem Greeting Design" class="carousel__img" />
+                      <div class="carousel__visual-overlay"></div>
+                      <span class="carousel__category">Greeting Design</span>
+                    </div>
+                    <div class="carousel__info">
+                      <p class="carousel__number">06 &mdash; Cultural &amp; Seasonal</p>
+                      <h3 class="carousel__title">Ramadhan Kareem — Seasonal Graphic</h3>
+                      <p class="carousel__desc">
+                        Elegant seasonal greeting design produced for Ramadhan, blending cultural
+                        symbolism with contemporary graphic design aesthetics for digital
+                        distribution across social platforms.
+                      </p>
+                      <ul class="tag-list">
+                        <li class="tag">Greeting Design</li>
+                        <li class="tag">Cultural Graphics</li>
+                        <li class="tag">Digital Media</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- ── SLIDE 7 ── Eid_Mubarak.jpg -->
+                <div class="carousel__slide" role="listitem" aria-label="Slide 7 of 10">
+                  <div class="carousel__slide-inner">
+                    <div class="carousel__visual">
+                      <img src="assets/images/Eid_Mubarak.jpg" alt="Eid Mubarak Greeting Design" class="carousel__img" />
+                      <div class="carousel__visual-overlay"></div>
+                      <span class="carousel__category">Seasonal Poster</span>
+                    </div>
+                    <div class="carousel__info">
+                      <p class="carousel__number">07 &mdash; Seasonal &amp; Cultural</p>
+                      <h3 class="carousel__title">Eid Mubarak — Greeting Poster</h3>
+                      <p class="carousel__desc">
+                        Celebratory Eid Mubarak greeting poster crafted with warm tones, ornate
+                        patterns, and deliberate typographic choices to convey joy and
+                        cultural significance across digital channels.
+                      </p>
+                      <ul class="tag-list">
+                        <li class="tag">Poster Design</li>
+                        <li class="tag">Canva</li>
+                        <li class="tag">Social Media</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- ── SLIDE 8 ── Cross_over_service.jpg -->
+                <div class="carousel__slide" role="listitem" aria-label="Slide 8 of 10">
+                  <div class="carousel__slide-inner">
+                    <div class="carousel__visual">
+                      <img src="assets/images/Cross_over_service.jpg" alt="Cross Over Service Event Poster" class="carousel__img" />
+                      <div class="carousel__visual-overlay"></div>
+                      <span class="carousel__category">Church / Event</span>
+                    </div>
+                    <div class="carousel__info">
+                      <p class="carousel__number">08 &mdash; Event Promotion</p>
+                      <h3 class="carousel__title">Cross Over Service — Event Poster</h3>
+                      <p class="carousel__desc">
+                        Eye-catching event poster for a cross-over church service — designed to
+                        communicate the event's spiritual energy and key details through strong
+                        typographic hierarchy and rich visual contrast.
+                      </p>
+                      <ul class="tag-list">
+                        <li class="tag">Event Poster</li>
+                        <li class="tag">Church Design</li>
+                        <li class="tag">Illustrator</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- ── SLIDE 9 ── Labour Day.jpg -->
+                <div class="carousel__slide" role="listitem" aria-label="Slide 9 of 10">
+                  <div class="carousel__slide-inner">
+                    <div class="carousel__visual">
+                      <img src="assets/images/Labour Day.jpg" alt="Labour Day Commemorative Poster" class="carousel__img" />
+                      <div class="carousel__visual-overlay"></div>
+                      <span class="carousel__category">National Holiday</span>
+                    </div>
+                    <div class="carousel__info">
+                      <p class="carousel__number">09 &mdash; Commemorative Design</p>
+                      <h3 class="carousel__title">Labour Day — Commemorative Poster</h3>
+                      <p class="carousel__desc">
+                        National holiday commemorative poster celebrating Labour Day — designed
+                        to honour the occasion with dignified visual language, bold messaging,
+                        and patriotic colour palette.
+                      </p>
+                      <ul class="tag-list">
+                        <li class="tag">Commemorative</li>
+                        <li class="tag">National Design</li>
+                        <li class="tag">Photoshop</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- ── SLIDE 10 ── Burger flyer.jpg -->
+                <div class="carousel__slide" role="listitem" aria-label="Slide 10 of 10">
+                  <div class="carousel__slide-inner">
+                    <div class="carousel__visual">
+                      <img src="assets/images/Burger flyer.jpg" alt="Commercial Burger Promotional Flyer" class="carousel__img" />
+                      <div class="carousel__visual-overlay"></div>
+                      <span class="carousel__category">Commercial Flyer</span>
+                    </div>
+                    <div class="carousel__info">
+                      <p class="carousel__number">10 &mdash; Commercial Design</p>
+                      <h3 class="carousel__title">Burger Promotional Flyer</h3>
+                      <p class="carousel__desc">
+                        Commercial food flyer designed to drive sales and appetite appeal —
+                        combining mouth-watering food photography composition, vibrant accent
+                        colours, and a persuasive promotional layout.
+                      </p>
+                      <ul class="tag-list">
+                        <li class="tag">Commercial Design</li>
+                        <li class="tag">Food Marketing</li>
+                        <li class="tag">Print &amp; Digital</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+              </div><!-- end .carousel__track -->
+            </div><!-- end .carousel__track-wrapper -->
+
+            <!-- Controls -->
+            <div class="carousel__controls">
+              <button class="carousel__btn" id="carousel-prev" aria-label="Previous slide">&#8592;</button>
+              <div class="carousel__dots" role="tablist" aria-label="Carousel slides" id="carousel-dots"></div>
+              <button class="carousel__btn" id="carousel-next" aria-label="Next slide">&#8594;</button>
+            </div>
+          </div><!-- end .carousel -->
+        </div>
+      </section>
+
+      <!-- ===== BROADCAST & ICT PROJECTS ===== -->
+      <section class="section section--alt" aria-labelledby="other-heading">
+        <div class="container">
+          <h2 id="other-heading" class="section-title">
+            Broadcast &amp; <span class="accent">ICT Projects</span>
+          </h2>
+          <div class="section-divider"></div>
+          <ul class="card-grid card-grid--2">
+
+            <li>
+              <article class="card" style="padding-top:0;overflow:hidden;">
+                <div class="card-thumb-wrap">
+                  <img src="assets/images/broadcast.jpg"
+                       alt="TVE and EFM Broadcast Training"
+                       class="card-thumb" />
+                </div>
+                <span class="card__meta">Broadcast</span>
+                <h3 class="card__title">TVE &amp; EFM Industrial Training</h3>
+                <p class="card__body">
+                  Hands-on placement at two broadcasting stations. Worked on live production pipelines,
+                  audio-visual technical systems, equipment troubleshooting, and daily media operations.
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Broadcasting Systems</li>
+                  <li class="tag">Live Production</li>
+                  <li class="tag">ICT Support</li>
+                </ul>
+              </article>
+            </li>
+
+            <li>
+              <article class="card" style="padding-top:0;overflow:hidden;">
+                <div class="card-thumb-wrap">
+                  <img src="assets/images/ICT Leadership.jpg"
+                       alt="CASFETA Digital Operations"
+                       class="card-thumb" />
+                </div>
+                <span class="card__meta">ICT Leadership</span>
+                <h3 class="card__title">CASFETA Digital Operations</h3>
+                <p class="card__body">
+                  Led ICT and media functions across five organisational levels. Managed digital
+                  communication, event coverage, information systems, and technical support
+                  for conferences and outreach programs.
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Digital Communication</li>
+                  <li class="tag">Event Documentation</li>
+                  <li class="tag">Media Coverage</li>
+                </ul>
+              </article>
+            </li>
+
+            <li>
+              <article class="card" style="padding-top:0;overflow:hidden;">
+                <div class="card-thumb-wrap">
+                  <img src="assets/images/Webdevelopment.jpg"
+                       alt="Portfolio Website"
+                       class="card-thumb" />
+                </div>
+                <span class="card__meta">Web Development</span>
+                <h3 class="card__title">Portfolio Website</h3>
+                <p class="card__body">
+                  Designed and developed this personal portfolio website from scratch using semantic
+                  HTML5 and pure CSS — featuring a responsive layout, animated carousel, and a
+                  cohesive design system with no CSS frameworks.
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">HTML5</li>
+                  <li class="tag">Pure CSS</li>
+                  <li class="tag">JavaScript</li>
+                </ul>
+              </article>
+            </li>
+
+            <li>
+              <article class="card" style="padding-top:0;overflow:hidden;">
+                <div class="card-thumb-wrap">
+                  <img src="assets/images/Multimedia.jpg"
+                       alt="Event Media Archives"
+                       class="card-thumb" />
+                </div>
+                <span class="card__meta">Multimedia</span>
+                <h3 class="card__title">Event Media Archives</h3>
+                <p class="card__body">
+                  Managed comprehensive media archives for Glorifer LTD events — organising photo
+                  and video libraries, maintaining digital asset workflows, and producing
+                  promotional content for distribution.
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Media Management</li>
+                  <li class="tag">Photo Editing</li>
+                  <li class="tag">Video Editing</li>
+                </ul>
+              </article>
+            </li>
+
+          </ul>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+      <div class="container">
+        <p class="footer-copy">&copy; 2026 Tumaini Jonas Mabamba. All rights reserved.</p>
+        <nav aria-label="Footer navigation">
+          <ul class="footer-nav">
+            <li><a href="index.html"  class="footer-link">Home</a></li>
+            <li><a href="about.html"  class="footer-link">About</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+
+    <script>
+      // ── Carousel ──────────────────────────────────────────
+      (function () {
+        const track    = document.getElementById('carousel-track');
+        const slides   = track.querySelectorAll('.carousel__slide');
+        const prevBtn  = document.getElementById('carousel-prev');
+        const nextBtn  = document.getElementById('carousel-next');
+        const dotsWrap = document.getElementById('carousel-dots');
+        const counter  = document.getElementById('carousel-counter');
+        const progBar  = document.getElementById('carousel-progress');
+        const total    = slides.length;
+        let current    = 0;
+        let autoTimer  = null;
+
+        slides.forEach((_, i) => {
+          const dot = document.createElement('button');
+          dot.className = 'carousel__dot' + (i === 0 ? ' is-active' : '');
+          dot.setAttribute('role', 'tab');
+          dot.setAttribute('aria-label', 'Go to slide ' + (i + 1));
+          dot.setAttribute('aria-selected', i === 0 ? 'true' : 'false');
+          dot.addEventListener('click', () => goTo(i));
+          dotsWrap.appendChild(dot);
+        });
+
+        function updateUI() {
+          track.style.transform = 'translateX(-' + (current * 100) + '%)';
+          counter.textContent = (current + 1) + ' / ' + total;
+          progBar.style.width = (((current + 1) / total) * 100) + '%';
+          progBar.parentElement.setAttribute('aria-valuenow', Math.round(((current + 1) / total) * 100));
+          dotsWrap.querySelectorAll('.carousel__dot').forEach((d, i) => {
+            d.classList.toggle('is-active', i === current);
+            d.setAttribute('aria-selected', i === current ? 'true' : 'false');
+          });
+        }
+
+        function goTo(index) {
+          current = (index + total) % total;
+          updateUI();
+          resetAuto();
+        }
+
+        function resetAuto() {
+          clearInterval(autoTimer);
+          autoTimer = setInterval(() => goTo(current + 1), 5000);
+        }
+
+        prevBtn.addEventListener('click', () => goTo(current - 1));
+        nextBtn.addEventListener('click', () => goTo(current + 1));
+
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'ArrowLeft')  goTo(current - 1);
+          if (e.key === 'ArrowRight') goTo(current + 1);
+        });
+
+        let touchStartX = 0;
+        track.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; }, { passive: true });
+        track.addEventListener('touchend', e => {
+          const diff = touchStartX - e.changedTouches[0].clientX;
+          if (Math.abs(diff) > 40) goTo(current + (diff > 0 ? 1 : -1));
+        });
+
+        track.closest('.carousel').addEventListener('mouseenter', () => clearInterval(autoTimer));
+        track.closest('.carousel').addEventListener('mouseleave', resetAuto);
+
+        updateUI();
+        resetAuto();
+      })();
+
+      // ── Mobile nav ────────────────────────────────────────
+      const toggle = document.querySelector('.nav-toggle');
+      const nav    = document.getElementById('primary-nav');
+      if (toggle && nav) {
+        toggle.addEventListener('click', () => {
+          const open = nav.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', open);
+        });
+      }
+    </script>
+
+  </body>
+</html>
